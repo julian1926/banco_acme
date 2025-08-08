@@ -1,0 +1,114 @@
+body {
+    background: #18151f;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.login {
+    background: #18151f;
+    padding: 38px 32px 32px 32px;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px #00000080, 0 1.5px 0.5px #2d273a inset;
+    width: 340px;
+    text-align: center;
+    position: relative;
+    border: 1.5px solid #bfa10044;
+}
+
+.login img {
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+    background: transparent;
+    margin-bottom: 10px;
+    box-shadow: none;
+}
+
+.login h1 {
+    color: #ffe066;
+    margin-bottom: 18px;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px #bfa10033;
+}
+
+.login h3{
+    color:#ffe066 ;
+}
+
+form#loginForm select,
+form#loginForm input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border: 1.5px solid #bfa100;
+    border-radius: 8px;
+    background: #18151f;
+    color: #ffe066;
+    font-size: 15px;
+    transition: border 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px #00000033 inset;
+}
+form#loginForm select:focus,
+form#loginForm input:focus {
+    border: 2px solid #ffe066;
+    outline: none;
+    box-shadow: 0 0 0 2px #bfa10044;
+}
+
+form#loginForm input::placeholder {
+    color: #bfa100cc;
+    opacity: 1;
+}
+
+form#loginForm button {
+    width: 100%;
+    padding: 13px;
+    background: #ffe066;
+    color: #18151f;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.08rem;
+    box-shadow: 0 2px 8px #bfa10033;
+    letter-spacing: 0.5px;
+    margin-bottom: 7px;
+    transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+}
+form#loginForm button:hover {
+    background: #bfa100;
+    color: #ffe066;
+    box-shadow: 0 4px 16px #bfa10055;
+}
+
+.links {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.links a {
+    color: #ffe066;
+    text-decoration: none;
+    font-size: 15px;
+    margin: 0 10px;
+    transition: color 0.2s;
+}
+.links a:hover {
+    text-decoration: underline;
+    color: #bfa100;
+}
+
+#mensaje {
+    color: #ffe066;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
